@@ -166,7 +166,7 @@ interface NormalizedOptionsSuccess {
 }
 
 /**
- * This type represents a union of possible results from the the function.
+ * This type represents a union of possible results from the function.
  *
  * @see {@link normalizeOptions}
  */

@@ -120,7 +120,7 @@ function _getBranch(
 
   // Following along as how we grab the forked branch name in our action
   // See: https://github.com/codecov/codecov-action/blob/main/src/buildExec.ts#L50
-  // And it's usage in the CLI: https://github.com/codecov/codecov-cli/blob/main/codecov_cli/services/commit/__init__.py#L48-L52
+  // And its usage in the CLI: https://github.com/codecov/codecov-cli/blob/main/codecov_cli/services/commit/__init__.py#L48-L52
   const context = GitHub.context;
   if (["pull_request", "pull_request_target"].includes(context.eventName)) {
     const payload = context.payload as PullRequestEvent;

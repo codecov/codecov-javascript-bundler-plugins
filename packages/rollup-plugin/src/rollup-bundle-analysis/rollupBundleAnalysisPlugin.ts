@@ -125,7 +125,7 @@ export const rollupBundleAnalysisPlugin: BundleAnalysisUploadPlugin = ({
                 relativeModulePathWithPrefix,
               );
 
-              // if the modules exists append chunk ids to the grabbed module
+              // if the module exists append chunk ids to the grabbed module
               // else create a new module and create a new entry in the map
               if (moduleEntry) {
                 moduleEntry.chunkUniqueIds.push(uniqueId);
