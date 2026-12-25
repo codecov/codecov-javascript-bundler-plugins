@@ -115,11 +115,11 @@ export function setTelemetryDataOnScope(
   bundler: string,
   metaFramework?: string,
 ) {
-  // some general information about where the plugins are being ram
+  // some general information about where the plugins are being run
   scope.setTag("node", process.version);
   scope.setTag("platform", process.platform);
 
-  // determine which plugin and it's version that's being used
+  // determine which plugin and version is being used
   scope.setTag("plugin.name", pluginInfo.name);
   scope.setTag("plugin.version", pluginInfo.version);
 
